@@ -1,0 +1,330 @@
+{
+  "Navbar": {
+    "products": "Məhsullar",
+    "solutions": "Həllər",
+    "pricing": "Qiymətlər",
+    "resources": "Resurslar",
+    "company": "Şirkət",
+    "login": "Daxil ol",
+    "book_demo": "Demo sifariş et"
+  },
+  "Hero": {
+    "title_1": "İdarə edin:",
+    "title_highlight": "Kulinariya İmperiyanız",
+    "subtitle": "İddialı qonaqpərvərlik brendləri üçün hər şey daxil əməliyyat sistemi. Əməliyyatları avtomatlaşdırın, satışları proqnozlaşdırın və qüsursuz yemək təcrübələri təqdim edin.",
+    "cta_primary": "Demo sifariş et",
+    "cta_secondary": "Xüsusiyyətləri Kəşf Et",
+    "ai_badge": "Süni İntellektlə Təchiz Edilib",
+    "trusted_by": "50-dən çox sürətlə böyüyən brend tərəfindən etibar edilir"
+  },
+  "Metrics": {
+    "badge": "Korporativ Təsdiqli",
+    "title_1": "Bunun üçün yaradılıb:",
+    "title_2": "Miqyas və Təhlükəsizlik",
+    "subtitle": "Biz sadəcə əməliyyatları optimallaşdırmırıq; gələcəyinizi təmin edirik. Korporativ səviyyədə yerli uyğunluq, bank səviyyəsində şifrələmə və sübut edilmiş ROI.",
+    "roi_label": "Orta ROI",
+    "roi_desc": "İlk 6 ayda Xalis Mənfəət Marjasında artım.",
+    "waste_desc": "Qida Tullantılarının Azaldılması",
+    "security_desc": "Bank səviyyəsində təhlükəsizlik və əməliyyat idarəetməsi.",
+    "uptime_desc": "Sıfır fasilə üçün ehtiyat yerli serverlər."
+  },
+  "DeviceShowcase": {
+    "title_1": "Vahid Əməliyyat Sistemi.",
+    "title_2": "İstənilən Cihaz.",
+    "subtitle": "Arxa ofis masaüstündən mətbəx ekran sisteminə (KDS) və menecerin cibinə qədər. Savoré bütün aparat ekosisteminizlə mükemmel sinxronizasiya olunur.",
+    "admin_portal": "İdarəetmə Portalı",
+    "kds_tablet": "KDS Planşeti",
+    "daily_revenue": "Gündəlik Gəlir"
+  },
+  "CommandCenter": {
+    "badge": "Korporativ Miqyas",
+    "title_1": "50+ Məkanı İdarə Edin",
+    "title_2": "bir kliklə.",
+    "subtitle": "Parçalanmış cədvəlləri unudun. Menyu yeniləmələrini, qiymət dəyişikliklərini və inventar protokollarını dərhal bütün qlobal filonuza göndərin. 99.99% iş vaxtı ilə real vaxt sinxronizasiyası.",
+    "push_button": "Menyu Yeniləməsini Göndər",
+    "syncing": "Sinxronizasiya edilir...",
+    "done": "Hazırdır",
+    "system_operational": "Sistem İşləyir",
+    "latency": "0.4s Qlobal Gecikmə",
+    "hq_label": "Baş Qərargah: Əsas İdarəetmə"
+  },
+  "ScrollFeatures": {
+    "qr-menu": {
+        "title": "Gözləmədən Sifariş",
+        "description": "Qonaqlara problemsiz skan və sifariş təcrübəsi təqdim edin. Xüsusi fərdiləşdirmə seçimləri, pəhriz filtrləmə və dərhal mətbəx ötürülməsi. Tətbiq yükləməyə ehtiyac yoxdur."
+    },
+    "unified-orders": {
+        "title": "Bütün Kanalları İdarə Edin",
+        "description": "Zomato, Swiggy və Uber Eats-dən gələn Yemək, Paket və Çatdırılma sifarişlərini vahid, xaosuz idarə panelində birləşdirin. Tablet qarışıqlığını həmişəlik aradan qaldırın."
+    },
+    "ai-analytics": {
+        "title": "Gələcək Tələbi Proqnozlaşdırın",
+        "description": "Satışlar, mənfəət marjaları və pik saatlar haqqında real vaxt məlumatları. Süni intellektimiz daha ağıllı hazırlaşmağınıza və tullantıları 18%-ə qədər azaltmağınıza kömək etmək üçün tələbi proqnozlaşdırır."
+    },
+    "inventory": {
+        "title": "Tullantıları 18% Azaldın",
+        "description": "Hər qramı izləyin. Reseptlərə əsaslanan avtomatik ehtiyat çıxılması, aşağı ehtiyat xəbərdarlıqları və mətbəxinizin fasiləsiz işləməsini təmin etmək üçün proqnozlaşdırıcı sifariş."
+    },
+    "staff-floor": {
+        "title": "İşçi Qüvvəsini Optimallaşdırın",
+        "description": "Dinamik mərtəbə planları ilə masa dövriyyəsini optimallaşdırın. İşçi növbələrini, performansı və əmək haqqını vahid inteqrasiya olunmuş sistemdə idarə edin."
+    }
+  },
+  "Pricing": {
+    "badge": "Şəffaf Qiymətlər",
+    "title_1": "Böyüməyə sərmayə qoyun,",
+    "title_2": "rəf məhsullarına deyil.",
+    "subtitle": "Sadə, sabit qiymətlər. Hər əməliyyat üçün gizli ödəniş yoxdur.",
+    "monthly": "Aylıq",
+    "annually": "İllik",
+    "save_badge": "(20% Qənaət)",
+    "need_help": "Seçimdə kömək lazımdır?",
+    "contact_sales": "Satış Komandamızla Əlaqə",
+    "most_popular": "Ən Populyar",
+    "start_trial": "Pulsuz Sınağa Başla",
+    "custom_btn": "Satışla Əlaqə",
+    "per_month": "/ay",
+    "starter": {
+        "name": "Başlanğıc",
+        "desc": "Müstəqil kafelər və tək məkanlar üçün.",
+        "f_1": "1 POS Terminalı",
+        "f_2": "Əsas İnventar",
+        "f_3": "Standart Hesabat",
+        "f_4": "E-poçt Dəstəyi",
+        "m_1": "Çox Məkanlı İdarəetmə",
+        "m_2": "Sİ Proqnozu",
+        "m_3": "API Girişi"
+    },
+    "growth": {
+        "name": "Böyümə",
+        "desc": "Genişlənən şəbəkələr və yüksək həcmli məkanlar üçün.",
+        "f_1": "Limitsiz Terminallar",
+        "f_2": "Təkmilləşdirilmiş İnventar və Tullantı",
+        "f_3": "Sİ Satış Proqnozu",
+        "f_4": "Prioritet 24/7 Dəstək",
+        "f_5": "Onlayn Sifariş İnteqrasiyası",
+        "m_1": "Xüsusi API İnteqrasiyası",
+        "m_2": "Xüsusi Uğur Meneceri"
+    },
+    "enterprise": {
+        "name": "Korporativ",
+        "desc": "50+ məkana malik qlobal franşizalar üçün.",
+        "f_1": "Böyümə paketindəki hər şey",
+        "f_2": "Xüsusi API İnteqrasiyası",
+        "f_3": "Xüsusi Uğur Meneceri",
+        "f_4": "SLA Zəmanətləri",
+        "f_5": "Yerində Təlim",
+        "f_6": "White Label Seçimləri"
+    }
+  },
+  "ProductTemplate": {
+    "get_started": "Başlayın",
+    "view_demo": "Demoya baxın",
+    "features_title": "Yüksək Həcm Üçün Hazırlanıb",
+    "features_desc": "Funksiyalarla zəngin, lakin zəhmətsiz. Pik saatların xaosunu idarə etmək üçün qonaqpərvərlik mütəxəssisləri tərəfindən hazırlanmışdır.",
+    "cta_title": "Yüksəltməyə hazırsınız?",
+    "book_demo": "Demo Rezervasiya Edin"
+  },
+  "Products": {
+    "qr-menu": {
+        "title": "Gözləmədən Ağıllı QR Menyu",
+        "subtitle": "Qonaq Təcrübəsi",
+        "description": "Qonaqlarınıza dərhal sifariş vermək imkanı yaradın. Tətbiq yükləmək yoxdur, ofisiant gözləmək yoxdur. Sadəcə skan edin, fərdiləşdirin və həzz alın. Masa dövriyyəsini 20% artırın.",
+        "b_1": "Ani Menyu Yeniləmələri",
+        "b_2": "Çoxdilli Dəstək",
+        "b_3": "Birbaşa Mətbəx Sinxronizasiyası",
+        "b_4": "Apple Pay & Google Pay",
+        "f_1_title": "Dinamik Fərdiləşdirmə",
+        "f_1_desc": "Avtomatik satış edən intuitiv interfeyslə qonaqlara yeməkləri dəyişdirməyə (əlavə pendir, soğan yoxdur) icazə verin.",
+        "f_2_title": "İldırım Sürətli Ödənişlər",
+        "f_2_desc": "İnteqrasiya edilmiş ödənişlər qonaqların saniyələr ərzində hesabı bölə və bəxşiş ödəyə biləcəyini bildirir.",
+        "f_3_title": "Qlobal Etibarlılıq",
+        "f_3_desc": "Beynəlxalq turistlər üçün avtomatik tərcümə. Menyuzunuz hər dildə danışır."
+    },
+    "ai-forecasting": {
+        "title": "Sİ ilə Satış Proqnozu",
+        "subtitle": "Savoré Neural",
+        "description": "Təxmin etməyi dayandırın. Bizim Sİ gələn cümə günü nə qədər burger satacağınızı dəqiq proqnozlaşdırmaq üçün tarixi məlumatları, hava şəraitini və yerli hadisələri təhlil edir.",
+        "b_1": "96% Dəqiqlik",
+        "b_2": "Hazırlıq Planları İnteqrasiyası",
+        "b_3": "İşçi Cədvəli",
+        "b_4": "Tullantıların Azaldılması",
+        "f_1_title": "Ağıllı Hazırlıq Planları",
+        "f_1_desc": "Proqnozlaşdırılan satışlara əsaslanaraq mətbəxinizə hər səhər nəyi doğrayıb hazırlayacağını dəqiq söyləyin.",
+        "f_2_title": "Kadrların Optimallaşdırılması",
+        "f_2_desc": "Sakit bir çərşənbə axşamı işçiləri həddindən artıq yükləməyin. Əmək xərclərinizi proqnozlaşdırılan tələblə mükəmməl uyğunlaşdırın.",
+        "f_3_title": "Hadisə Məlumatlılığı",
+        "f_3_desc": "Süni intellektimiz yaxınlıqda futbol oyunu olduğunu bilir və satış proqnozunuzu buna uyğun olaraq tənzimləyir."
+    },
+    "enterprise-dashboard": {
+        "title": "Qlobal Korporativ İdarə Paneli",
+        "subtitle": "Baş Qərargah Nəzarəti",
+        "description": "Bütün franşizanızı bir ekrandan idarə edin. Menyu yeniləmələrini 50 məkana göndərin, birləşdirilmiş hesabatlara baxın və ətraflı icazələri idarə edin.",
+        "b_1": "Birləşdirilmiş Hesabat",
+        "b_2": "Rola Əsaslanan Giriş",
+        "b_3": "Mərkəzi Menyu Göndərilməsi",
+        "b_4": "Audit Qeydləri",
+        "f_1_title": "Qlobal Menyu Göndərilməsi",
+        "f_1_desc": "Dubay, London və Nyu-York məkanlarında yeni mövsümi məhsulu bir kliklə işə salın.",
+        "f_2_title": "Rola Əsaslanan Təhlükəsizlik",
+        "f_2_desc": "Mağaza Menecerlərinə yalnız öz mağazalarına giriş verin, Regional Menecerlər isə bütün ərazini görsün.",
+        "f_3_title": "Real Vaxt Aqreqasiyası",
+        "f_3_desc": "Bütün qrupunuz üçün canlı satış lenti. Gündəlik gəlirinizin saniyə-saniyə artmasını izləyin."
+    },
+    "inventory": {
+        "title": "Real Vaxt İnventar Nəzarəti",
+        "subtitle": "Arxa Ofis",
+        "description": "Çatdırılmadan yeməyə qədər inqrediyentlərin hər qramını izləyin. Sifarişlər verildikcə ehtiyatı avtomatik çıxın. Tullantıları qazancınızı yeməzdən əvvəl tutun.",
+        "b_1": "Canlı Ehtiyat Geri Sayımı",
+        "b_2": "Fərq Hesabatları",
+        "b_3": "Tullantı İzləmə",
+        "b_4": "Çox Məkanlı Transfer",
+        "f_1_title": "Ağıllı Çıxılmalar",
+        "f_1_desc": "Burger satırsınız? İnventarınızdan avtomatik olaraq 1 çörək, 150 q mal əti və 20 ml sous çıxırıq.",
+        "f_2_title": "Aşağı Ehtiyat Xəbərdarlıqları",
+        "f_2_desc": "Kritik məhsullar yenidən sifariş nöqtəsinə çatanda SMS və ya E-poçt vasitəsilə bildiriş alın. Bir məhsulu bir daha heç vaxt bitirməyin.",
+        "f_3_title": "Fərq Təhlili",
+        "f_3_desc": "Oğurluq, artıq porsiya və ya israfı dərhal aşkar etmək üçün 'Nəzəri İstifadə' ilə 'Faktiki İstifadə'ni müqayisə edin."
+    },
+    "recipe-costing": {
+        "title": "Dəqiq Resept Xərcləri",
+        "subtitle": "Maliyyə Nəzarəti",
+        "description": "Hər yeməyin istehsalının nə qədər başa gəldiyini dəqiq bilin. Tərəddüd edən inqrediyent qiymətlərini nəzərə alın və mənfəət marjanızı qoruyun.",
+        "b_1": "Canlı Marja İzləmə",
+        "b_2": "Menyu Mühəndisliyi",
+        "b_3": "Porsiya Nəzarəti",
+        "b_4": "Qiymət Simulyasiyası",
+        "f_1_title": "Dinamik Xərcləmə",
+        "f_1_desc": "Avokadonun qiyməti artarsa, Guacamole xərciniz dərhal yenilənir. Gəlirinizi qoruyun.",
+        "f_2_title": "Menyu Mühəndisliyi",
+        "f_2_desc": "'Ulduzlarınızı' (Yüksək Mənfəət, Yüksək Populyarlıq) və 'İtlərinizi' (Aşağı Mənfəət, Aşağı Populyarlıq) müəyyənləşdirin.",
+        "f_3_title": "Alt Resept Yerləşdirmə",
+        "f_3_desc": "Mürəkkəb reseptlər qurun. 'Pomidor Sousu' alt reseptinizi 10 fərqli yeməkdə problemsiz istifadə edin."
+    },
+    "stock-procurement": {
+        "title": "Avtomatlaşdırılmış Satınalma",
+        "subtitle": "Təchizat Zənciri",
+        "description": "Satınalmanızı sadələşdirin. Par səviyyələrinə əsasən Satınalma Sifarişlərini avtomatik yaradın, WhatsApp/E-poçt vasitəsilə təchizatçılara göndərin və hesab-fakturaları dərhal rəqəmsallaşdırın.",
+        "b_1": "Avtomatik PO Yaradılması",
+        "b_2": "Təchizatçı Portalı",
+        "b_3": "Fatura Rəqəmsallaşdırılması",
+        "b_4": "Qiymət Dəyişkənliyi Xəbərdarlıqları",
+        "f_1_title": "Bir Kliklə Yenidən Sifariş",
+        "f_1_desc": "Sistem satış proqnozuna əsasən nə almalı olduğunuzu təklif edir. Siz bir toxunuşla təsdiqləyirsiniz.",
+        "f_2_title": "Təchizatçı Əlaqələri",
+        "f_2_desc": "Bütün satıcılarınızı bir yerdə idarə edin. Çatdırılma performansını və kredit şərtlərini asanlıqla izləyin.",
+        "f_3_title": "Fatura OCR",
+        "f_3_desc": "Fiziki hesab-fakturaların şəklini çəkin. Süni intellektimiz sətir maddələrini çıxarır və ehtiyat səviyyələrinizi yeniləyir."
+    },
+    "unified-pos": {
+        "title": "Vahid POS İnteqrasiyaları",
+        "subtitle": "Sifariş Aqreqasiyası",
+        "description": "Planşetlərlə hoqqabazlıq etməyi dayandırın. UberEats, Zomato, Swiggy və Deliveroo sifarişlərini birbaşa vahid idarə panelinə alın. Bir printer, bir iş axını.",
+        "b_1": "Planşet Xaosunu Aradan Qaldırın",
+        "b_2": "Avtomatik Qəbul Qaydaları",
+        "b_3": "Vahid Menyu İdarəetməsi",
+        "b_4": "Bir Kliklə Stok Sinxronizasiyası",
+        "f_1_title": "Menyu Sinxronizasiyası",
+        "f_1_desc": "Qiymətinizi bir dəfə yeniləyin və bütün çatdırılma platformalarında dərhal əks olunsun. Daha əl ilə məlumat daxil edilmir.",
+        "f_2_title": "Aqreqasiya edilmiş Analitika",
+        "f_2_desc": "Marketinq xərclərinizi optimallaşdırmaq üçün UberEats və Zomato arasında performansı yan-yana müqayisə edin.",
+        "f_3_title": "Planşet Birləşdirilməsi",
+        "f_3_desc": "5 vızıldayan planşeti bir şıq əsas ekranla əvəz edin. Piştaxta qarışıqlığını və səs-küyü azaldın."
+    }
+  },
+  "Company": {
+    "About": {
+        "badge": "Hekayəmiz",
+        "title_1": "Biz əməliyyat sistemini qururuq",
+        "title_2": "müasir qonaqpərvərlik üçün.",
+        "description": "Restoranlar mürəkkəb maşınlardır. Biz parçalanmış naqilləri sizinlə öyrənən, uyğunlaşan və miqyaslanan tək, ağıllı əməliyyat sistemi ilə əvəz edirik.",
+        "v_1_title": "Dəqiqlik",
+        "v_1_desc": "Biz hisslərdən çox məlumatlara inanırıq. Kodun hər pikseli və sətri bir məqsədə xidmət edir.",
+        "v_2_title": "Qonaq Birinci",
+        "v_2_desc": "Texnologiya görünməz olmalıdır. Qonaqpərvərlik təcrübəsi şahdır.",
+        "v_3_title": "Sürət",
+        "v_3_desc": "Sürətli proqram təminatı sürətli masa dövriyyəsi deməkdir. Gecikmə bizim düşmənimizdir.",
+        "v_4_title": "Etibarlılıq",
+        "v_4_desc": "Sisteminiz şam yeməyi zamanı çökə bilməz. Biz 99.99% işləmə vaxtı üçün qururuq.",
+        "mission_title": "Mətbəxdən doğulub.",
+        "mission_1": "Savoré iclas zalında tikilməyib. O, minlərlə biletin itirildiyini, inventarın israf edildiyini və menecerlərin cədvəllərdən yorulduğunu gördükdən sonra tikilib.",
+        "mission_2": "Biz 'POS sistemlərinin Teslasını' yaratmaq üçün yola çıxdıq - şıq, avtonom və amansızcasına səmərəli. Bu gün biz dünya üzrə 5000-dən çox məkana güc veririk və hər gün milyonlarla əməliyyatı emal edirik."
+    },
+    "Contact": {
+        "badge": "Qlobal Dəstək",
+        "title": "Əlaqə Saxlayın",
+        "description": "Əməliyyatlarınızı müasirləşdirməyə hazırsınız? İcra komandamız bütün dünyada yerləşdirməyə hazırdır.",
+        "call_title": "Bizə Birbaşa Zəng Edin",
+        "call_sub": "24/7 Korporativ Dəstək Xətti",
+        "email_title": "E-poçt Dəstəyi",
+        "email_sub": "Satış və Texniki Sorğular",
+        "form_fname": "Ad",
+        "form_lname": "Soyad",
+        "form_email": "İş E-poçtu",
+        "form_company": "Şirkət Adı",
+        "form_help": "Necə kömək edə bilərik?",
+        "form_send": "Mesaj Göndər",
+        "form_sending": "Göndərilir...",
+        "form_sent_alert": "Mesaj Göndərildi! Qısa müddətdə sizinlə əlaqə saxlayacağıq."
+    }
+  },
+  "AIForecasting": {
+    "badge": "Süni İntellektli",
+    "title_1": "Reaksiya verməyi dayandırın.",
+    "title_2": "Proqnozlaşdırmağa başlayın.",
+    "subtitle": "Ənənəvi analitika sizə dünən nə baş verdiyini söyləyir. Savoré-nin Neyron Mühərriki sizə sabah nə hazırlayacağınızı söyləyir və tələb artımlarını 94% dəqiqliklə proqnozlaşdırır.",
+    "tab_standard": "Standart Analitika",
+    "tab_ai": "Sİ Proqnozu"
+  },
+  "PlatformShowcase": {
+    "title": "Dəqiqlik Barmaqlarınızın Ucunda",
+    "subtitle": "Proqnozlaşdırıcı işə qəbuldan dinamik qiymət təyininə qədər, Savoré-nin əməliyyatlarınızı real vaxt rejimində necə idarə etdiyini izləyin."
+  },
+  "Footer": {
+    "copyright": "© 2025 Savoré Inc.",
+    "rights": "Bütün hüquqlar qorunur.",
+    "part_of": "Bir icacorp.org şirkətidir",
+    "cols": {
+      "product": "Məhsul",
+      "comparisons": "Müqayisələr",
+      "company": "Şirkət",
+      "resources": "Resurslar"
+    },
+    "comparisons": {
+      "vs_apicbase": "Savoré vs Apicbase",
+      "vs_marketman": "Savoré vs MarketMan",
+      "vs_toast": "Savoré vs Toast",
+      "vs_r365": "Savoré vs Restaurant365",
+      "vs_oracle": "Savoré vs Oracle Simphony"
+    },
+    "legal": {
+      "terms": "Şərtlər və Qaydalar",
+      "privacy": "Məxfilik Siyasəti",
+      "cookie": "Kuki Siyasəti"
+    }
+  },
+  "ScrollFeatures": {
+    "title_1": "Vahid Əməliyyat Sistemi.",
+    "title_2": "Sonsuz İmkanlar.",
+    "qr-menu": {
+      "title": "Zero-Wait Ordering",
+      "description": "Empower guests with a seamless scan-and-order experience. Specific customization options, dietary filtering, and instant kitchen transmission."
+    },
+    "unified-orders": {
+      "title": "Command All Channels",
+      "description": "Aggregate Dine-in, Takeaway, and Delivery orders from Zomato, Swiggy, and Uber Eats into a single, chaos-free dashboard."
+    },
+    "ai-analytics": {
+      "title": "Predict Future Demand",
+      "description": "Real-time insights on sales, profit margins, and peak hours. Our AI predicts demand to help you prep smarter and reduce waste by up to 18%."
+    },
+    "inventory": {
+      "title": "Cut Waste by 18%",
+      "description": "Track every gram. Automated stock deduction based on recipes, low-stock alerts, and predictive ordering to keep your kitchen running without interruptions."
+    },
+    "staff-floor": {
+      "title": "Optimize Workforce",
+      "description": "Optimize table turnover with dynamic floor plans. Manage staff shifts, performance, and payroll in one integrated system."
+    }
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "Navbar": {
+    "products": "Products",
+    "solutions": "Solutions",
+    "pricing": "Pricing",
+    "resources": "Resources",
+    "company": "Company",
+    "login": "Log in",
+    "book_demo": "Book a Demo"
+  },
+  "Hero": {
+    "title_1": "Orchestrate your",
+    "title_highlight": "Culinary Empire",
+    "subtitle": "The all-in-one operating system for ambitious hospitality brands. Automate operations, predict sales, and deliver flawless dining experiences.",
+    "cta_primary": "Book a Demo",
+    "cta_secondary": "Explore Features",
+    "ai_badge": "Powered by Artificial Intelligence",
+    "trusted_by": "Trusted by 50+ High-Growth Brands"
+  },
+  "Metrics": {
+    "badge": "Enterprise Proven",
+    "title_1": "Built for",
+    "title_2": "Scale & Security",
+    "subtitle": "We don\\'t just optimize operations; we secure your future. Enterprise-grade localized compliance, bank-level encryption, and proven ROI.",
+    "roi_label": "Average ROI",
+    "roi_desc": "Increase in Net Profit Margin within first 6 months.",
+    "waste_desc": "Food Waste Reduction",
+    "security_desc": "Bank-grade security & operational governance.",
+    "uptime_desc": "Redundant localized servers for zero downtime."
+  },
+  "DeviceShowcase": {
+    "title_1": "One OS.",
+    "title_2": "Any Device.",
+    "subtitle": "From the back-office desktop to the kitchen display system (KDS) and the manager\\'s pocket. Savoré syncs perfectly across your entire hardware ecosystem.",
+    "admin_portal": "Admin Portal",
+    "kds_tablet": "KDS Tablet",
+    "daily_revenue": "Daily Revenue"
+  },
+  "CommandCenter": {
+    "badge": "Enterprise Scale",
+    "title_1": "Command 50+ locations",
+    "title_2": "in one click.",
+    "subtitle": "Forget fragmented spreadsheets. Push menu updates, pricing changes, and inventory protocols to your entire global fleet instantly. Real-time synchronization with 99.99% uptime.",
+    "push_button": "Push Menu Update",
+    "syncing": "Syncing...",
+    "done": "Done",
+    "system_operational": "System Operational",
+    "latency": "0.4s Global Latency",
+    "hq_label": "HQ: Master Control"
+  },
+  "ScrollFeatures": {
+    "qr-menu": {
+        "title": "Zero-Wait Ordering",
+        "description": "Empower guests with a seamless scan-and-order experience. Specific customization options, dietary filtering, and instant kitchen transmission. No app download required."
+    },
+    "unified-orders": {
+        "title": "Command All Channels",
+        "description": "Aggregate Dine-in, Takeaway, and Delivery orders from Zomato, Swiggy, and Uber Eats into a single, chaos-free dashboard. Eliminate tablet clutter forever."
+    },
+    "ai-analytics": {
+        "title": "Predict Future Demand",
+        "description": "Real-time insights on sales, profit margins, and peak hours. Our AI predicts demand to help you prep smarter and reduce waste by up to 18%."
+    },
+    "inventory": {
+        "title": "Cut Waste by 18%",
+        "description": "Track every gram. Automated stock deduction based on recipes, low-stock alerts, and predictive ordering to keep your kitchen running without interruptions."
+    },
+    "staff-floor": {
+        "title": "Optimize Workforce",
+        "description": "Optimize table turnover with dynamic floor plans. Manage staff shifts, performance, and payroll in one integrated system."
+    }
+  },
+  "Pricing": {
+    "badge": "Transparent Pricing",
+    "title_1": "Invest in growth,",
+    "title_2": "not shelfware.",
+    "subtitle": "Simple, flat pricing. No hidden fees per transaction.",
+    "monthly": "Monthly",
+    "annually": "Annually",
+    "save_badge": "(Save 20%)",
+    "need_help": "Need help choosing?",
+    "contact_sales": "Contact our Sales Team",
+    "most_popular": "Most Popular",
+    "start_trial": "Start Free Trial",
+    "custom_btn": "Contact Sales",
+    "per_month": "/mo",
+    "starter": {
+        "name": "Starter",
+        "desc": "For independent cafes and single locations.",
+        "f_1": "1 POS Terminal",
+        "f_2": "Basic Inventory",
+        "f_3": "Standard Reporting",
+        "f_4": "Email Support",
+        "m_1": "Multi-Location Mgmt",
+        "m_2": "AI Forecasting",
+        "m_3": "API Access"
+    },
+    "growth": {
+        "name": "Growth",
+        "desc": "For expanding chains and high-volume venues.",
+        "f_1": "Unlimited Terminals",
+        "f_2": "Advanced Inventory & Waste",
+        "f_3": "AI Sales Forecasting",
+        "f_4": "Priority 24/7 Support",
+        "f_5": "Online Ordering Integration",
+        "m_1": "Custom API Integration",
+        "m_2": "Dedicated Success Manager"
+    },
+    "enterprise": {
+        "name": "Enterprise",
+        "desc": "For global franchises with 50+ locations.",
+        "f_1": "Everything in Growth",
+        "f_2": "Custom API Integration",
+        "f_3": "Dedicated Success Manager",
+        "f_4": "SLA Guarantees",
+        "f_5": "On-Site Training",
+        "f_6": "White Label Options"
+    }
+  },
+  "ProductTemplate": {
+    "get_started": "Get Started",
+    "view_demo": "View Demo",
+    "features_title": "Built for High-Volume",
+    "features_desc": "Feature-rich yet effortless. Designed by hospitality experts to handle the chaos of rush hour.",
+    "cta_title": "Ready to upgrade?",
+    "book_demo": "Book a Demo"
+  },
+  "Products": {
+    "qr-menu": {
+        "title": "Zero-Wait Smart QR Menu",
+        "subtitle": "Guest Experience",
+        "description": "Empower your guests to order instantly. No app downloads, no waiting for waiters. Just scan, customize, and enjoy. Increase table turnover by 20%.",
+        "b_1": "Instant Menu Updates",
+        "b_2": "Multi-Language Support",
+        "b_3": "Direct-to-Kitchen Sync",
+        "b_4": "Apple Pay & Google Pay",
+        "f_1_title": "Dynamic Customization",
+        "f_1_desc": "Let guests modify dishes (extra cheese, no onion) with an intuitive UI that upsells automatically.",
+        "f_2_title": "Flash-Fast Payments",
+        "f_2_desc": "Integrated payments mean guests can split bills and tip in seconds, reducing checkout friction.",
+        "f_3_title": "Global Reliability",
+        "f_3_desc": "Automatic translation for international tourists. Your menu speaks every language."
+    },
+    "ai-forecasting": {
+        "title": "AI-Powered Sales Forecasting",
+        "subtitle": "Savoré Neural",
+        "description": "Stop guessing. Our AI analyzes historical data, weather patterns, and local events to predict exactly how many burgers you'll sell next Friday.",
+        "b_1": "96% Accuracy",
+        "b_2": "Prep Plans Integration",
+        "b_3": "Staff Scheduling",
+        "b_4": "Waste Reduction",
+        "f_1_title": "Smart Prep Plans",
+        "f_1_desc": "Tell your kitchen exactly what to chop and prep each morning based on predicted sales.",
+        "f_2_title": "Staffing Optimization",
+        "f_2_desc": "Don't overstaff a quiet Tuesday. Align your labor costs perfectly with predicted demand.",
+        "f_3_title": "Event Awareness",
+        "f_3_desc": "Our AI knows there's a football game nearby and adjusts your sales forecast accordingly."
+    },
+    "enterprise-dashboard": {
+        "title": "Global Enterprise Dashboard",
+        "subtitle": "HQ Control",
+        "description": "Command your entire franchise from one screen. Push menu updates to 50 locations, view consolidated reports, and manage granular permissions.",
+        "b_1": "Consolidated Reporting",
+        "b_2": "Role-Based Access",
+        "b_3": "Central Menu Push",
+        "b_4": "Audit Logs",
+        "f_1_title": "Global Menu Push",
+        "f_1_desc": "Launch a new seasonal item across Dubai, London, and New York locations in a single click.",
+        "f_2_title": "Role-Based Security",
+        "f_2_desc": "Give Store Managers access to their store only, while Regional Managers see the whole territory.",
+        "f_3_title": "Real-Time Aggregation",
+        "f_3_desc": "Live sales ticker for your entire group. Watch your daily revenue climb second by second."
+    },
+    "inventory": {
+        "title": "Real-Time Inventory Control",
+        "subtitle": "Back of House",
+        "description": "Track every gram of ingredients from delivery to dish. Automatically deduct stock as orders are placed. Catch wastage before it eats your profits.",
+        "b_1": "Live Stock Countdown",
+        "b_2": "Variance Reports",
+        "b_3": "Wastage Tracking",
+        "b_4": "Multi-Location Transfer",
+        "f_1_title": "Smart Deductions",
+        "f_1_desc": "Selling a burger? We automatically deduct 1 bun, 150g beef, and 20ml sauce from your inventory.",
+        "f_2_title": "Low Stock Alerts",
+        "f_2_desc": "Get notified via SMS or Email when critical items hit their re-order point. Never 86 an item again.",
+        "f_3_title": "Variance Analysis",
+        "f_3_desc": "Compare 'Theoretical Usage' vs 'Actual Usage' to spot theft, over-portioning, or waste immediately."
+    },
+    "recipe-costing": {
+        "title": "Precision Recipe Costing",
+        "subtitle": "Financial Control",
+        "description": "Know exactly how much every dish costs to produce. Account for fluctuating ingredient prices and protect your profit margins.",
+        "b_1": "Live Margin Tracking",
+        "b_2": "Menu Engineering",
+        "b_3": "Portion Control",
+        "b_4": "Price Simulation",
+        "f_1_title": "Dynamic Costing",
+        "f_1_desc": "If the price of Avocados goes up, your Guacamole cost updates instantly. Protect your bottom line.",
+        "f_2_title": "Menu Engineering",
+        "f_2_desc": "Identify your 'Stars' (High Profit, High Popularity) and 'Dogs' (Low Profit, Low Popularity).",
+        "f_3_title": "Sub-Recipe Nesting",
+        "f_3_desc": "Build complex recipes. Use your 'Tomato Sauce' sub-recipe in 10 different dishes seamlessly."
+    },
+    "stock-procurement": {
+        "title": "Automated Procurement",
+        "subtitle": "Supply Chain",
+        "description": "Streamline your purchasing. Auto-generate Purchase Orders based on par levels, send to suppliers via WhatsApp/Email, and digitize invoices instantly.",
+        "b_1": "Auto-PO Generation",
+        "b_2": "Supplier Portal",
+        "b_3": "Invoice Digitzation",
+        "b_4": "Price Fluctuation Alerts",
+        "f_1_title": "One-Click Reordering",
+        "f_1_desc": "System suggests what to buy based on sales forecast. You approve with a single tap.",
+        "f_2_title": "Supplier Relations",
+        "f_2_desc": "Manage all your vendors in one place. Track delivery performance and credit terms effortlessly.",
+        "f_3_title": "Invoice OCR",
+        "f_3_desc": "Snap a photo of physical invoices. Our AI extracts the line items and updates your stock levels."
+    },
+    "unified-pos": {
+        "title": "Unified POS Integrations",
+        "subtitle": "Order Aggregation",
+        "description": "Stop juggling tablets. Receive UberEats, Zomato, Swiggy, and Deliveroo orders directly into a single dashboard. One printer, one workflow.",
+        "b_1": "Eliminate Tablet Chaos",
+        "b_2": "Auto-Accept Rules",
+        "b_3": "Unified Menu Management",
+        "b_4": "Single-Click Stock Sync",
+        "f_1_title": "Menu Syncing",
+        "f_1_desc": "Update your price once, and it reflects across all delivery platforms instanty. No more manual data entry.",
+        "f_2_title": "Aggregated Analytics",
+        "f_2_desc": "Compare performance between UberEats and Zomato side-by-side to optimize your marketing spend.",
+        "f_3_title": "Tablet Consolidation",
+        "f_3_desc": "Replace 5 buzzing tablets with one sleek master screen. Reduce counter clutter and noise."
+    }
+  },
+  "Company": {
+    "About": {
+        "badge": "Our Story",
+        "title_1": "We build the OS for",
+        "title_2": "modern hospitality.",
+        "description": "Restaurants are complex machines. We replace the fragmented wiring with a single, intelligent operating system that learns, adapts, and scales with you.",
+        "v_1_title": "Precision",
+        "v_1_desc": "We believe in data over gut feeling. Every pixel and line of code serves a purpose.",
+        "v_2_title": "Guest First",
+        "v_2_desc": "Technology should be invisible. The hospitality experience is king.",
+        "v_3_title": "Velocity",
+        "v_3_desc": "Fast software means fast table turns. Latency is our enemy.",
+        "v_4_title": "Reliability",
+        "v_4_desc": "Your system cannot crash during dinner rush. We build for 99.99% uptime.",
+        "mission_title": "Born from the kitchen.",
+        "mission_1": "Savoré wasn't built in a boardroom. It was built after seeing thousands of tickets lost, inventory wasted, and managers burned out by spreadsheets.",
+        "mission_2": "We set out to create the \"Tesla of POS systems\"—sleek, autonomous, and relentlessly efficient. Today, we power over 5,000 locations globally, processing millions in transactions daily."
+    },
+    "Contact": {
+        "badge": "Global Support",
+        "title": "Get in Touch",
+        "description": "Ready to modernize your operations? Our implementation team is ready to deploy worldwide.",
+        "call_title": "Call Us Directly",
+        "call_sub": "24/7 Enterprise Support Line",
+        "email_title": "Email Support",
+        "email_sub": "Sales & Technical Inquiries",
+        "form_fname": "First Name",
+        "form_lname": "Last Name",
+        "form_email": "Business Email",
+        "form_company": "Company Name",
+        "form_help": "How can we help?",
+        "form_send": "Send Message",
+        "form_sending": "Sending...",
+        "form_sent_alert": "Message Sent! We'll be in touch shortly."
+    }
+  },
+  "AIForecasting": {
+    "badge": "AI-Native Intelligence",
+    "title_1": "Stop reacting.",
+    "title_2": "Start predicting.",
+    "subtitle": "Traditional embedded analytics tell you what happened yesterday. Savoré\\'s Neural Engine tells you what to prep tomorrow, predicting demand spikes with 94% accuracy.",
+    "tab_standard": "Standard Analytics",
+    "tab_ai": "AI Forecast"
+  },
+  "PlatformShowcase": {
+    "title": "Precision at Your Fingertips",
+    "subtitle": "From predictive staffing to dynamic pricing, watch how Savoré takes control of your operations in real-time."
+  },
+  "Footer": {
+    "copyright": "© 2025 Savoré Inc.",
+    "rights": "All rights reserved.",
+    "part_of": "An icacorp.org company",
+    "cols": {
+      "product": "Product",
+      "comparisons": "Comparisons",
+      "company": "Company",
+      "resources": "Resources"
+    },
+    "comparisons": {
+      "vs_apicbase": "Savoré vs Apicbase",
+      "vs_marketman": "Savoré vs MarketMan",
+      "vs_toast": "Savoré vs Toast",
+      "vs_r365": "Savoré vs Restaurant365",
+      "vs_oracle": "Savoré vs Oracle Simphony"
+    },
+    "legal": {
+      "terms": "Terms & Conditions",
+      "privacy": "Privacy Policy",
+      "cookie": "Cookie Policy"
+    }
+  },
+  "ScrollFeatures": {
+    "title_1": "One Operating System.",
+    "title_2": "Infinite Possibilities.",
+    "qr-menu": {
+      "title": "Zero-Wait Ordering",
+      "description": "Empower guests with a seamless scan-and-order experience. Specific customization options, dietary filtering, and instant kitchen transmission."
+    },
+    "unified-orders": {
+      "title": "Command All Channels",
+      "description": "Aggregate Dine-in, Takeaway, and Delivery orders from Zomato, Swiggy, and Uber Eats into a single, chaos-free dashboard."
+    },
+    "ai-analytics": {
+      "title": "Predict Future Demand",
+      "description": "Real-time insights on sales, profit margins, and peak hours. Our AI predicts demand to help you prep smarter and reduce waste by up to 18%."
+    },
+    "inventory": {
+      "title": "Cut Waste by 18%",
+      "description": "Track every gram. Automated stock deduction based on recipes, low-stock alerts, and predictive ordering to keep your kitchen running without interruptions."
+    },
+    "staff-floor": {
+      "title": "Optimize Workforce",
+      "description": "Optimize table turnover with dynamic floor plans. Manage staff shifts, performance, and payroll in one integrated system."
+    }
+  }
+}
